@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Full Stack Assignments Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+    margin:0;
+    font-family:Segoe UI;
+    background:#050816;
+    color:white;
+}
+
+header{
+    text-align:center;
+    padding:40px;
+}
+
+header h1{
+    font-size:40px;
+}
+
+header span{
+    color:#8b5cf6;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+}
+
+/* CARD */
+.card{
+    background:#0b1020;
+    border:1px solid #4f46e5;
+    border-radius:18px;
+    padding:20px;
+    margin-bottom:40px;
+    box-shadow:0 0 20px rgba(99,102,241,0.2);
+}
+
+/* GRID */
+.grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:15px;
+    margin-top:15px;
+}
+
+.box{
+    background:#111827;
+    padding:15px;
+    border-radius:12px;
+    border:1px solid #374151;
+}
+
+/* CODE */
+pre{
+    background:#0f172a;
+    padding:15px;
+    border-radius:10px;
+    overflow:auto;
+    color:#22c55e;
+}
+
+/* OUTPUT */
+.output{
+    background:white;
+    color:black;
+    border-radius:10px;
+    padding:15px;
+}
+
+/* BLOG PREVIEW */
+.nav{
+    display:flex;
+    justify-content:space-between;
+    padding:10px;
+    background:#eee;
+}
+
+.hero{
+    background:linear-gradient(90deg,#6366f1,#9333ea);
+    color:white;
+    text-align:center;
+    padding:40px;
+}
+
+.posts{
+    display:flex;
+    gap:10px;
+    padding:20px;
+}
+
+.post{
+    flex:1;
+    height:80px;
+    border-radius:8px;
+}
+
+.p1{background:#818cf8;}
+.p2{background:#f472b6;}
+.p3{background:#22d3ee;}
+
+.todo-item{
+    background:#eee;
+    padding:8px;
+    margin:5px 0;
+    border-radius:5px;
+}
+
+.api-box{
+    font-family:monospace;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>My <span>Assignments Portfolio</span></h1>
+</header>
+
+<div class="container">
+
+<!-- ================= ASSIGNMENT 1 ================= -->
+<div class="card">
+<h2>Assignment 1: Personal Blog Website</h2>
+
+<div class="grid">
+<div class="box">
+<h3>Features</h3>
+<ul>
+<li>Responsive Layout</li>
+<li>Grid System</li>
+<li>Animations</li>
+</ul>
+</div>
+
+<div class="box">
+<h3>Reflection</h3>
+<p>Learned HTML, CSS layout design and responsiveness.</p>
+</div>
+</div>
+
+<h3>Code</h3>
+<pre>
+&lt;section class="hero"&gt;
+  &lt;h1&gt;My Blog&lt;/h1&gt;
+&lt;/section&gt;
+</pre>
+
+<h3>Output</h3>
+<div class="output">
+
+<div class="nav">
+<b>MyBlog</b>
+<span>Home About</span>
+</div>
+
+<div class="hero">
+<h2>Welcome to Blog</h2>
+</div>
+
+<div class="posts">
+<div class="post p1"></div>
+<div class="post p2"></div>
+<div class="post p3"></div>
+</div>
+
+</div>
+</div>
+
+<!-- ================= ASSIGNMENT 2 ================= -->
+<div class="card">
+<h2>Assignment 2: To-Do List</h2>
+
+<div class="grid">
+<div class="box">
+<h3>Features</h3>
+<ul>
+<li>Add Task</li>
+<li>Delete Task</li>
+</ul>
+</div>
+
+<div class="box">
+<h3>Challenge</h3>
+<p>DOM manipulation and dynamic updates.</p>
+</div>
+</div>
+
+<h3>Code</h3>
+<pre>
+function addTask(){
+  let li = document.createElement("li");
+  li.innerText = "Task";
+}
+</pre>
+
+<h3>Output</h3>
+<div class="output">
+<div class="todo-item">✔ Learn HTML</div>
+<div class="todo-item">✔ Learn JS</div>
+</div>
+</div>
+
+<!-- ================= ASSIGNMENT 3 ================= -->
+<div class="card">
+<h2>Assignment 3: REST API (Node.js)</h2>
+
+<div class="grid">
+<div class="box">
+<h3>Features</h3>
+<ul>
+<li>CRUD API</li>
+<li>Express Routing</li>
+</ul>
+</div>
+
+<div class="box">
+<h3>Reflection</h3>
+<p>Understood backend and API development.</p>
+</div>
+</div>
+
+<h3>Code</h3>
+<pre class="api-box">
+app.get("/notes",(req,res)=>{
+  res.json([{id:1,title:"Note"}]);
+});
+</pre>
+
+<h3>Output</h3>
+<div class="output api-box">
+[
+ { "id": 1, "title": "Note" }
+]
+</div>
+</div>
+
+<!-- ================= ASSIGNMENT 4 ================= -->
+<div class="card">
+<h2>Assignment 4: Weather App (React)</h2>
+
+<div class="grid">
+<div class="box">
+<h3>Code</h3>
+<pre>
+useEffect(()=>{
+  fetchWeather();
+},[]);
+</pre>
+</div>
+
+<div class="box">
+<h3>Output</h3>
+<div class="output">
+🌤 Delhi - 32°C - Clear Sky
+</div>
+</div>
+</div>
+
+</div>
+
+<!-- ================= ASSIGNMENT 5 ================= -->
+<div class="card">
+<h2>Assignment 5: MERN CRUD App</h2>
+
+<div class="grid">
+<div class="box">
+<h3>Features</h3>
+<ul>
+<li>Login System</li>
+<li>CRUD Operations</li>
+<li>MongoDB Database</li>
+</ul>
+</div>
+
+<div class="box">
+<h3>Reflection</h3>
+<p>Learned full stack integration (Frontend + Backend + DB).</p>
+</div>
+</div>
+
+<h3>Code</h3>
+<pre>
+router.post("/user", createUser);
+router.get("/user", getUser);
+</pre>
+
+<h3>Output</h3>
+<div class="output">
+User List Loaded Successfully
+</div>
+</div>
+
+</div>
+
+</body>
+</html>
